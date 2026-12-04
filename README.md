@@ -1,5 +1,9 @@
 # MindNext 官网
 
+<p align="center">
+  <a href="https://mindnext.cn"><img alt="MindNext 官网" src="assets/badges/mindnext-v3.png" height="28"></a>
+</p>
+
 MindNext 官方网站（www.mindnext.cn）的静态站点源码：单文件 `index.html`
 加上 `assets/` 静态资源，页面文案在运行时读取站点根目录的
 `content.json`（由管理后台生成，不在本仓库内）。
