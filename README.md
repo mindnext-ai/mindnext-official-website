@@ -1,5 +1,9 @@
 # MindNext 官网
 
+## 分支与合并全景
+
+![分支与合并全景](https://graph.mindnext.cn/graph/mindnext-ai/mindnext-official-website.svg)
+
 <p align="center">
   <a href="https://mindnext.cn"><img alt="MindNext 官网" src="assets/badges/mindnext-v3.png" height="28"></a>
 </p>
