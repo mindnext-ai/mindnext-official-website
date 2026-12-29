@@ -20,3 +20,5 @@ MindNext 官方网站（www.mindnext.cn）的静态站点源码：单文件 `ind
 
 把 `index.html` 与 `assets/` 上传到站点根目录即可。HTML 走协商缓存
 （no-cache + ETag），静态资源可配一年 immutable 强缓存。
+
+本仓库仅供学习研究，未经作者许可不得复制、商用或用于参赛。
